@@ -24,19 +24,21 @@ Most of my web apps: React frontends and NestJS backends, written in TypeScript.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo"  />
 </div>
 
-## Data
+## Python & Go
 
-Data pipelines in Python, analytics in DuckDB.
+Data pipelines in Python with analytics in DuckDB. Small backends in Go, like the one behind my [homepage](https://czubinski.dev), and infrastructure apps.
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="8" />
   <img src="https://cdn.simpleicons.org/duckdb/FFF000" height="40" alt="duckdb logo"  />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
 </div>
 
-## Homelab
+## DevOps
 
-A single-node Kubernetes cluster on a Mac Mini, managed with Argo CD in GitOps style. Public apps go through a Cloudflare Tunnel with no open ports, private tools sit behind WireGuard. See [homelab](https://github.com/MescoCzubinski/homelab).
+My homelab: a single-node Kubernetes cluster on a Mac Mini, managed with Argo CD in GitOps style. Public apps go through a Cloudflare Tunnel with no open ports, private tools sit behind WireGuard. See [homelab](https://github.com/MescoCzubinski/homelab).
 
 <div align="left">
   <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="40" alt="kubernetes logo"  />
@@ -48,14 +50,6 @@ A single-node Kubernetes cluster on a Mac Mini, managed with Argo CD in GitOps s
   <img src="https://cdn.simpleicons.org/argo/EF7B4D" height="40" alt="argo cd logo"  />
   <img width="8" />
   <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="40" alt="cloudflare logo"  />
-</div>
-
-## Go
-
-Small backends, like the one behind my [homepage](https://czubinski.dev), and infrastructure apps.
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
 </div>
 
 ## Other tools
