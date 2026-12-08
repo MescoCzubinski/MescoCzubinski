@@ -6,39 +6,37 @@ I'm interested in architecture (both software architecture and buildings), machi
 
 ## JavaScript ecosystem
 
-Most of my web apps: React frontends and NestJS backends, written in TypeScript. But also:
+Most of my web apps: React frontends and NestJS backends in TypeScript. Also Node.js, Angular and Tailwind CSS.
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="8" />
+  <img width="32" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
   <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="32" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo"  />
 </div>
 
 ## Python & Go
 
-Data pipelines in Python with analytics in DuckDB. Small backends in Go, like the one behind my [homepage](https://czubinski.dev), and infrastructure apps.
+Python for simulations, graph analysis, optimisation and machine learning and data pipelines. Go for small backends, like the one behind my [homepage](https://czubinski.dev), and infrastructure apps.
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="8" />
-  <img src="https://cdn.simpleicons.org/duckdb/FFF000" height="40" alt="duckdb logo"  />
-  <img width="8" />
+  <img width="32" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
 </div>
 
 ## DevOps
 
-My homelab: a single-node Kubernetes cluster on a Mac Mini, managed with Argo CD in GitOps style. Public apps go through a Cloudflare Tunnel with no open ports, private tools sit behind WireGuard. See [homelab](https://github.com/MescoCzubinski/homelab).
+A Mac Mini running Kubernetes: everything in Git and applied by Argo CD, public apps through a Cloudflare Tunnel, private tools only over WireGuard. See [homelab](https://github.com/MescoCzubinski/homelab).
 
 <div align="left">
   <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="40" alt="kubernetes logo"  />
@@ -58,10 +56,8 @@ My homelab: a single-node Kubernetes cluster on a Mac Mini, managed with Argo CD
   <img src="https://cdn.simpleicons.org/claude/D97757" height="40" alt="claude logo"  />
   <img width="8" />
   <img src="https://cdn.simpleicons.org/claudecode/D97757" height="40" alt="claude code logo"  />
-  <img width="8" />
+  <img width="32" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="8" />
-  <img src="https://cdn.simpleicons.org/cursor/000000/FFFFFF" height="40" alt="cursor logo"  />
 </div>
 
 ##
